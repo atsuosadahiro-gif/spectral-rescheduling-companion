@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the companion and the linked Hexagon preprint."
+type: software
+title: "The value of a second rescheduling opportunity in spectral testing — verification companion"
+version: "1.0.0"
+authors:
+  - family-names: Sadahiro
+    given-names: Atsuo
+    orcid: "https://orcid.org/0009-0007-0245-0426"
+license: CC-BY-4.0
+url: "https://hexagonmath.org/2612.03691v1"
